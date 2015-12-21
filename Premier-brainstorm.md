@@ -1,22 +1,23 @@
-Besoin
-======
+La première rencontre était à propos de la liste des besoins
 
 Général
--------
+=======
 
 * Avoir un logiciel pour gérer les fiches de personnage d'un joueur
   * Un joueur peut posséder plusieurs personnages, mais un seul actif
   * Un personnage qui meurt/disparait/... devient inactif
 * Facilité la communication entre les gens sur facebook et les autres
-* Ne pas forcer les gens à se créer un compte
+* Ne pas imposer un compte facebook à un joueur
 * Un joueur ne doit pas avoir accès à l'information des autres joueurs
 * Une solution qui fonctionne sans Internet
 * Une liste d'objet à donner au joueur en début de jeu
-* Validation de la fiche de personnage
+* Validation côté client et serveur de la fiche de personnage
+  * Validation intelligente des habilités
 * Offir un guide rapide de création, comme un manuel de joueur
 * Multilangue (fr/eng)
 
-### Futurs besoins
+Futurs besoins
+--------------
 
 * Gérer des groupes de personnage
 * Système de messagerie entre joueur et organisateur
@@ -28,7 +29,8 @@ Général
 * Paiement en ligne
 * Réservation de repas auprès du cuisinier
 
-### Communication
+Communication
+-------------
 
 Des idées d'amélioration de communication entre joueur et organisateur
 
@@ -38,51 +40,60 @@ Des idées d'amélioration de communication entre joueur et organisateur
 * Forum non désiré à cause de la maintenance
 
 Utilisateur
------------
+===========
 
-### Type
+Type
+----
 * [admin] pour l'administration générale
 * [consultant] pour gérer tous les personnages
 * [accueil] approuve le paiement d'un joueur et attribut des points xp/autre
 * [user] utilisateur qui contient un ou plusieurs personnages
 
-### Connectivité
+Connectivité
+------------
 * Déconnexion de la session manuellement. Ne pas avoir d'auto-deconnect.
 
 Navigation
-----------
-### [Joueur]
+==========
+[Joueur]
+--------
 * Modification fiche (Level up)
 * Création d'un personnage (Nouveau)
 
-### [Consultant]
+[Consultant]
+------------
 * Choix de joueur/personnage (Consultation)
 
-### [Accueil]
+[Accueil]
+---------
 * Paiment
 
 Permission
-----------
+==========
 
 Joueur < Consultant < Accueil < Admin
 
-### [Joueur]
+[Joueur]
+--------
 * Modification de sa fiche sur type de champs non lié aux habilités
 * L'attribution de point d'expérience en approbation
 
-### [Consultant]
+[Consultant]
+------------
 * Choix de joueur/personnage (Consultation)
 * Modification limité
 * Définir l'état du personnage (principal, inactif)
 
-### [Accueil]
+[Accueil]
+---------
 * Approbation du point d'xp/autre et du paiement
 
-### [Admin]
+[Admin]
+-------
 * Modification sans restriction
 
 Gestion de point expérience
----------------------------
+===========================
 
 * Le joueur reçoit 1 XP pour le(s) personnage(s) joué(s) à l'accueil de l'activité
   * L'XP reçu est temporaire jusqu'à la prochaine activité
@@ -91,7 +102,7 @@ Gestion de point expérience
 * 1 seul xp par habilité/discipline
 
 Début de jeu
-------------
+============
 
 Une fois l'entré du joueur est valide :
 * Réception du 1 XP
@@ -101,11 +112,12 @@ Une fois l'entré du joueur est valide :
 * Afficher information supplémentaire
 
 Fiche de personnage
--------------------
+===================
 
 À compléter
 
-### Champs
+Champs
+------
 * Champs personnels
   * Nom, histoire, autre, groupe
 * Commerce
@@ -113,7 +125,8 @@ Fiche de personnage
 * Note consultant visible que par consultant
 * Note admin visible que par admin
 
-### Affichage
+Affichage
+---------
 * Option pour afficher que ses habilités ou toutes les habilités possibles
 * Aide/description de chaque habilité
 * Suggestion pour nouveau joueur
