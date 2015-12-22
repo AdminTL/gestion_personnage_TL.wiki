@@ -28,6 +28,8 @@ Futurs besoins
 * Historique de modification de personnage
 * Paiement en ligne
 * Réservation de repas auprès du cuisinier
+* FAQ
+* Accélérer la compréhension des règles au moment de la création de personnage par image/animation/vidéo
 
 Communication
 -------------
