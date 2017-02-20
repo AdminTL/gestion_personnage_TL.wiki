@@ -21,14 +21,15 @@ Fonction :
 * Ajouter une publication d'objet perdu
 * Visualiser des objets perdus
 * Ajouter une note sur un objet perdu
-* Proposition une mise à jour sur une publication d'objet perdu
+* Proposition d'une mise à jour sur une publication d'objet perdu
 
 ## Vue administrateur
 Hérite des fonctions du visiteur.
 Fonction :
 * Validation d'une publication ou d'une mise à jour. La validation va permettre d'afficher la publication.
 * Modifier la liste des lieux d'événement
-* Fermer une publication
+* Changer le status d'une publication (fermer, ouvrir, ...)
+* Configurer les champs, au besoin, du formulaire
 
 ## Formulaire d'une publication
 **Il faut définir l'effet selon le mode vue ou édition.**
@@ -62,6 +63,9 @@ Une publication a aussi un status :
 
 ## Vue d'ensemble
 On désire voir une liste des publications avec un sommaire.
+* Faire du filtrage de donnée (selon le type d'objet, l'événement, la date, etc.)
+* Faire une liste avec les informations sommaires
+* Pouvoir cliquer sur un élément pour afficher plus d'information
 
 # Question sur la conception
 * Pour la date d'objet perdu, on mettrait habituellement la date de l'événement (qui peut se tenir sur plusieurs jours). Veut-on plus de précision?
