@@ -16,14 +16,16 @@ Dans quel but?
 * Système serveur/client web + base de donnée
 * Deux différentes vue : une vue public pour visiteur et une vue privée pour administrateur
 
-## Vue visiteur
+# Analyse fonctionnelle
+## Acteurs
+### Visiteur
 Fonction : 
 * Ajouter une publication d'objet perdu
 * Visualiser des objets perdus
 * Ajouter une note sur un objet perdu
 * Proposition d'une mise à jour sur une publication d'objet perdu
 
-## Vue administrateur
+### Administrateur
 Hérite des fonctions du visiteur.
 Fonction :
 * Validation d'une publication ou d'une mise à jour. La validation va permettre d'afficher la publication.
