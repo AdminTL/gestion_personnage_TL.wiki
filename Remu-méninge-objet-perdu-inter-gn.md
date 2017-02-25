@@ -14,7 +14,8 @@ Dans quel but?
 
 # Conception technique
 * Système serveur/client web + base de donnée
-* Deux différentes vue : une vue public pour visiteur et une vue privée pour administrateur
+* Deux acteurs: visiteur et administrateur
+* Deux vue: formulaire et vue par liste avec action et filtre selon le type d'acteur
 
 # Analyse fonctionnelle
 ## Acteurs
@@ -63,7 +64,7 @@ Une publication a aussi un status :
 * Trouvé
 * Perdu
 
-## Vue d'ensemble
+## Vue en liste
 On désire voir une liste des publications avec un sommaire.
 * Faire du filtrage de donnée (selon le type d'objet, l'événement, la date, etc.)
 * Faire une liste avec les informations sommaires
