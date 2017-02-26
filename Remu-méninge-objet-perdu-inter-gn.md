@@ -72,3 +72,6 @@ On désire voir une liste des publications avec un sommaire.
 
 # Question sur la conception
 * Pour la date d'objet perdu, on mettrait habituellement la date de l'événement (qui peut se tenir sur plusieurs jours). Veut-on plus de précision?
+
+# Proposition
+* Ne pas mettre de description ou de photo lorsqu'un objet est trouvé pour motiver les voleurs, mettre le lieu physique et le type d'objet.
